@@ -20,10 +20,27 @@ The program defines a class `Demo` with:
 4. Outside the class:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
+   - 
 ## Program
-Add code Here
+
+class Demo:
+
+    def __init__(self):
+    
+        self.status = "Alive"
+        
+        print(self.status)
+
+    def __del__(self):
+    
+        print("Object is being destroyed")
+
+obj = Demo()
+
+del obj
 
 ## 🧪 Output
+<img width="307" height="82" alt="image" src="https://github.com/user-attachments/assets/c77efb33-25fd-4c85-ade4-59b0ae63e30c" />
 
 ## Result
-
+program has been executed successfully
